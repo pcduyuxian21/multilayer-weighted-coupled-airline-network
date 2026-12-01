@@ -1,0 +1,51 @@
+{
+  "configs": [
+    [
+      0.1,
+      600
+    ],
+    [
+      0.05,
+      100
+    ],
+    [
+      0.03,
+      100
+    ],
+    [
+      0.02,
+      100
+    ]
+  ],
+  "T": 25,
+  "t_eval": 10,
+  "t_extra": [
+    5,
+    15,
+    25
+  ],
+  "Kmax": 30,
+  "seed": 20260831,
+  "gamma0": 0.1,
+  "lam": 0.5,
+  "n_supra": 821,
+  "methods": [
+    "OURS",
+    "DC",
+    "BC",
+    "CC",
+    "EC",
+    "PR",
+    "WKS",
+    "EDCC",
+    "PC",
+    "DCC",
+    "FTOPSIS"
+  ],
+  "scopes": {
+    "ALL267": 267,
+    "CN_INT": 83,
+    "CN_CARGO": 80
+  },
+  "beta_mode": "uniform per-edge constant"
+}

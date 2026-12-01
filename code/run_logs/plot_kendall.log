@@ -1,0 +1,14 @@
+方法集（10 种）: ['OURS', 'DC', 'BC', 'CC', 'EC', 'PR', 'WKS', 'PC', 'DCC', 'FTOPSIS']
+
+与本文方法的 Kendall τ（按值降序）:
+FTOPSIS    0.8545
+DC         0.8394
+WKS        0.8349
+PR         0.8221
+DCC        0.8054
+EC         0.8039
+CC         0.7468
+BC         0.6340
+PC         0.4623
+
+已保存 figures_real/fig2_kendall_real.png

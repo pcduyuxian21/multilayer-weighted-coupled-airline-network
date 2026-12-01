@@ -1,0 +1,52 @@
+{
+  "all_baselines": [
+    "DC",
+    "BC",
+    "CC",
+    "EC",
+    "PR",
+    "WKS",
+    "EDCC",
+    "PC",
+    "MVC",
+    "DCC",
+    "MC",
+    "FTOPSIS"
+  ],
+  "main_baselines": [
+    "DC",
+    "BC",
+    "CC",
+    "EC",
+    "PR",
+    "WKS",
+    "EDCC",
+    "PC",
+    "MVC",
+    "DCC",
+    "MC",
+    "FTOPSIS"
+  ],
+  "appendix_baselines": [],
+  "category": {
+    "DC": "度类",
+    "BC": "路径类",
+    "CC": "路径类",
+    "EC": "特征向量类",
+    "PR": "特征向量类",
+    "WKS": "核分解类",
+    "MC": "核分解类",
+    "EDCC": "路径类（有效距离）",
+    "PC": "社区类",
+    "MVC": "社区类",
+    "DCC": "局部结构异质性",
+    "FTOPSIS": "多属性决策类"
+  },
+  "method_count": {
+    "all": 12,
+    "main": 12,
+    "appendix": 0
+  },
+  "total_methods": 13,
+  "_note": "探索口径（作者 2026-09-18 指令）：恢复全部 12 个基线 —— DC/BC/CC/EC/PR/WKS/EDCC/PC/MVC/DCC/MC/FTOPSIS，与本文方法合计 13 种。EDCC（有效距离接近中心性）、MVC（模块度活力）为此前两轮已退役基线，MC（M-centrality）为同批精简基线，本轮按作者指令一并恢复。本表仅供实验对比，论文正文口径仍为 10 方法。"
+}

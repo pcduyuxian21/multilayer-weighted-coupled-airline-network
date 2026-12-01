@@ -1,0 +1,270 @@
+{
+  "checks": [
+    {
+      "check": "①现算 vs 当前CSV :: DC",
+      "pass": true,
+      "detail": "max|Δ| = 3.553e-15，max 相对差 = 5.014e-13（容差 1e-09）"
+    },
+    {
+      "check": "①现算 vs 当前CSV :: BC",
+      "pass": true,
+      "detail": "max|Δ| = 9.888e-17，max 相对差 = 5.837e-13（容差 1e-09）"
+    },
+    {
+      "check": "①现算 vs 当前CSV :: CC",
+      "pass": true,
+      "detail": "max|Δ| = 1.819e-12，max 相对差 = 2.969e-15（容差 1e-09）"
+    },
+    {
+      "check": "①现算 vs 当前CSV :: EC",
+      "pass": true,
+      "detail": "max|Δ| = 9.958e-17，max 相对差 = 8.422e-13（容差 1e-09）"
+    },
+    {
+      "check": "①现算 vs 当前CSV :: PR",
+      "pass": true,
+      "detail": "max|Δ| = 9.888e-17，max 相对差 = 3.576e-13（容差 1e-09）"
+    },
+    {
+      "check": "①现算 vs 当前CSV :: WKS",
+      "pass": true,
+      "detail": "max|Δ| = 0.000e+00，max 相对差 = 0.000e+00（容差 1e-09）"
+    },
+    {
+      "check": "①现算 vs 当前CSV :: PC",
+      "pass": true,
+      "detail": "max|Δ| = 9.021e-17，max 相对差 = 2.717e-14（容差 1e-09）"
+    },
+    {
+      "check": "①现算 vs 当前CSV :: DCC",
+      "pass": true,
+      "detail": "max|Δ| = 5.684e-14，max 相对差 = 2.190e-16（容差 1e-09）"
+    },
+    {
+      "check": "①现算 vs 当前CSV :: FTOPSIS",
+      "pass": true,
+      "detail": "max|Δ| = 1.110e-16，max 相对差 = 8.830e-15（容差 1e-09）"
+    },
+    {
+      "check": "②参照版 vs 当前CSV :: DC",
+      "pass": true,
+      "detail": "max|Δ| = 3.553e-15，max 相对差 = 5.014e-13（容差 1e-09）"
+    },
+    {
+      "check": "②参照版 vs 当前CSV :: BC",
+      "pass": true,
+      "detail": "max|Δ| = 9.888e-17，max 相对差 = 5.837e-13（容差 1e-09）"
+    },
+    {
+      "check": "②参照版 vs 当前CSV :: CC",
+      "pass": true,
+      "detail": "max|Δ| = 1.819e-12，max 相对差 = 2.969e-15（容差 1e-09）"
+    },
+    {
+      "check": "②参照版 vs 当前CSV :: EC",
+      "pass": true,
+      "detail": "max|Δ| = 2.776e-16，max 相对差 = 8.367e-13（容差 1e-09）"
+    },
+    {
+      "check": "②参照版 vs 当前CSV :: PR",
+      "pass": true,
+      "detail": "max|Δ| = 9.888e-17，max 相对差 = 3.576e-13（容差 1e-09）"
+    },
+    {
+      "check": "②参照版 vs 当前CSV :: WKS",
+      "pass": true,
+      "detail": "max|Δ| = 0.000e+00，max 相对差 = 0.000e+00（容差 1e-09）"
+    },
+    {
+      "check": "②参照版 vs 当前CSV :: PC",
+      "pass": true,
+      "detail": "max|Δ| = 9.021e-17，max 相对差 = 2.717e-14（容差 1e-09）"
+    },
+    {
+      "check": "②参照版 vs 当前CSV :: DCC",
+      "pass": true,
+      "detail": "max|Δ| = 5.684e-14，max 相对差 = 2.190e-16（容差 1e-09）"
+    },
+    {
+      "check": "②参照版 vs 当前CSV :: FTOPSIS",
+      "pass": true,
+      "detail": "max|Δ| = 1.110e-16，max 相对差 = 8.830e-15（容差 1e-09）"
+    },
+    {
+      "check": "③参照版 vs 历史13mCSV :: EDCC",
+      "pass": true,
+      "detail": "max|Δ| = 8.327e-17，max 相对差 = 4.491e-16（历史范围 0–0.3334 / 现算 0–0.3334）"
+    },
+    {
+      "check": "③参照版 vs 历史13mCSV :: MVC",
+      "pass": true,
+      "detail": "max|Δ| = 3.109e-15，max 相对差 = 6.753e-15（历史范围 0–0.852 / 现算 0–0.852）"
+    },
+    {
+      "check": "③参照版 vs 历史13mCSV :: MC",
+      "pass": true,
+      "detail": "max|Δ| = 3.725e-09，max 相对差 = 6.045e-16（历史范围 0.1377–6.743e+07 / 现算 0.1377–6.743e+07）"
+    }
+  ],
+  "ours_source": "scores_real.csv 的 OURS 列",
+  "n_methods": 13,
+  "all_pass": true,
+  "topk": {
+    "OURS": [
+      "ZSPD",
+      "ZGGG",
+      "ZBAA",
+      "ZGSZ",
+      "ZUTF",
+      "ZLXY",
+      "ZBAD",
+      "ZUCK",
+      "ZHCC",
+      "ZWWW"
+    ],
+    "DC": [
+      "ZSPD",
+      "ZGGG",
+      "ZGSZ",
+      "ZBAA",
+      "ZUTF",
+      "ZSHC",
+      "ZBAD",
+      "ZUCK",
+      "ZPPP",
+      "ZLXY"
+    ],
+    "BC": [
+      "ZSPD",
+      "ZWWW",
+      "ZBAA",
+      "ZUTF",
+      "ZGGG",
+      "ZGSZ",
+      "ZUUU",
+      "ZHEC",
+      "ZBAD",
+      "ZHCC"
+    ],
+    "CC": [
+      "ZSPD",
+      "ZGGG",
+      "ZGSZ",
+      "ZBAA",
+      "ZLXY",
+      "ZSHC",
+      "ZUTF",
+      "ZUCK",
+      "ZHCC",
+      "ZBAD"
+    ],
+    "EC": [
+      "ZSPD",
+      "ZGGG",
+      "ZGSZ",
+      "ZBAA",
+      "ZSHC",
+      "ZSSS",
+      "ZUCK",
+      "ZBAD",
+      "ZLXY",
+      "ZUUU"
+    ],
+    "PR": [
+      "ZSPD",
+      "ZGGG",
+      "ZBAA",
+      "ZGSZ",
+      "ZUTF",
+      "ZBAD",
+      "ZSHC",
+      "ZPPP",
+      "ZLXY",
+      "ZUCK"
+    ],
+    "WKS": [
+      "ZBAA",
+      "ZBAD",
+      "ZGGG",
+      "ZGHA",
+      "ZGSZ",
+      "ZHCC",
+      "ZHHH",
+      "ZJHK",
+      "ZLXY",
+      "ZPPP"
+    ],
+    "EDCC": [
+      "ZSPD",
+      "ZBAA",
+      "ZGGG",
+      "ZGSZ",
+      "ZBAD",
+      "ZLXY",
+      "ZUTF",
+      "ZHCC",
+      "ZUCK",
+      "ZSHC"
+    ],
+    "PC": [
+      "ZHCC",
+      "ZHEC",
+      "ZSWA",
+      "ZBYZ",
+      "ZMCK",
+      "ZBAA",
+      "ZHNY",
+      "ZBHH",
+      "ZSQD",
+      "ZYJM"
+    ],
+    "MVC": [
+      "ZSPD",
+      "ZGGG",
+      "ZBAA",
+      "ZGSZ",
+      "ZSHC",
+      "ZHCC",
+      "ZSSS",
+      "ZWWW",
+      "ZUUU",
+      "ZSQD"
+    ],
+    "DCC": [
+      "ZGGG",
+      "ZSPD",
+      "ZUTF",
+      "ZBAA",
+      "ZGSZ",
+      "ZUCK",
+      "ZLXY",
+      "ZBAD",
+      "ZPPP",
+      "ZHCC"
+    ],
+    "MC": [
+      "ZSPD",
+      "ZGGG",
+      "ZBAA",
+      "ZGSZ",
+      "ZUTF",
+      "ZBAD",
+      "ZSHC",
+      "ZLXY",
+      "ZUCK",
+      "ZPPP"
+    ],
+    "FTOPSIS": [
+      "ZSPD",
+      "ZGGG",
+      "ZBAA",
+      "ZGSZ",
+      "ZWWW",
+      "ZUTF",
+      "ZSHC",
+      "ZBAD",
+      "ZUUU",
+      "ZPPP"
+    ]
+  }
+}

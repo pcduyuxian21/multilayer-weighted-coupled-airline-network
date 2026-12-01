@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived data, please cite the article below."
+title: "Identifying influential airports in a multilayer weighted coupled airline network: Evidence from the Chinese air transportation network"
+abstract: >-
+  Reference implementation of a multilayer weighted coupled airline network model
+  (domestic passenger, international passenger and cargo layers) and a
+  topology-function-dynamics framework with validation-driven CRITIC-TOPSIS
+  aggregation for airport influence identification. Empirical scope: 267 Chinese
+  airports within a 551-node network built from 2025 full-year flight records.
+authors:
+  - family-names: "Du"
+    given-names: "Yuxian"
+    email: "caacsri_duyuxian@163.com"
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+keywords:
+  - multilayer network
+  - airline network
+  - airport importance
+  - cascading failure
+  - CRITIC
+  - TOPSIS
+  - complex networks
+references:
+  - type: article
+    title: "Identifying influential airports in a multilayer weighted coupled airline network: Evidence from the Chinese air transportation network"
+    authors:
+      - family-names: "Du"
+        given-names: "Yuxian"
+        email: "caacsri_duyuxian@163.com"
+    journal: "Chaos, Solitons & Fractals"
+    year: 2026
+    status: submitted

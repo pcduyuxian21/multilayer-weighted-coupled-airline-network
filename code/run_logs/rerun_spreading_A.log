@@ -1,0 +1,30 @@
+[23:12:46] 加载真实数据并构建多层网络...
+[23:12:47] 超图就绪：821 节点, 6789 边
+[23:12:47] 读取既有排名矩阵（复用 rankings_real.csv，保证与主实验一致）...
+[23:12:47] 方法集（9 种）: ['OURS', 'DC', 'BC', 'CC', 'WKS', 'EC', 'PR', 'EDCC', 'FTOPSIS']
+[23:12:47] 计算新基准 σ（SI/SIR/IC，β0=1.0）...
+[23:13:36] σ 唯一值: SI=263, SIR=256, IC=207
+[23:13:36] 计算 Kendall τ 与显著性检验...
+[23:13:36] SI  τ 前5: {'WKS': 0.919, 'DC': 0.918, 'PR': 0.872, 'EC': 0.857, 'OURS': 0.81}
+[23:13:36] SIR τ 前5: {'WKS': 0.855, 'DC': 0.849, 'PR': 0.816, 'EC': 0.809, 'OURS': 0.774}
+[23:13:36] IC  τ 前5: {'WKS': 0.786, 'DC': 0.78, 'EC': 0.775, 'PR': 0.753, 'OURS': 0.727}
+[23:13:36] OURS vs SI σ 的 bootstrap τ = 0.809 [0.781, 0.836]
+[23:13:37] OURS vs WKS 置换检验: Δτ=-0.1094, p=1.0000
+[23:13:39] OURS vs WKS (SIR) 置换检验: Δτ=-0.0812, p=1.0000
+[23:13:40] OURS vs WKS (IC) 置换检验: Δτ=-0.0590, p=1.0000
+[23:13:40] 调用 topk_spreading_models.py ...
+[23:13:43] 加载真实数据并构建超图...
+[23:13:44] 超图: 821 节点, 6789 边
+[23:13:44] 参与比较的方法（9 种）: ['OURS', 'DC', 'BC', 'CC', 'WKS', 'EC', 'PR', 'EDCC', 'FTOPSIS']
+Traceback (most recent call last):
+  File "E:\WorkBuddy\working\paper\paper_1\paper_output_A\code\topk_spreading_models.py", line 245, in <module>
+    main()
+  File "E:\WorkBuddy\working\paper\paper_1\paper_output_A\code\topk_spreading_models.py", line 175, in main
+    tick(f"===== {mname} 模型（beta={cfg['beta']}, gamma={cfg['gamma']}, runs={cfg['runs']}）=====")
+KeyError: 'beta'
+Traceback (most recent call last):
+  File "E:\WorkBuddy\working\paper\paper_1\paper_output_A\code\rerun_spreading_weight.py", line 117, in <module>
+    subprocess.run([sys.executable, os.path.join(CODE, "topk_spreading_models.py")], check=True)
+  File "D:\Python\Python310\lib\subprocess.py", line 526, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['D:\\Python\\Python310\\python.exe', 'E:\\WorkBuddy\\working\\paper\\paper_1\\paper_output_A\\code\\topk_spreading_models.py']' returned non-zero exit status 1.

@@ -1,0 +1,6 @@
+[info] 有并列的方法: ['BC', 'WKS', 'PC']
+[info] 完全无并列的方法: ['OURS', 'DC', 'CC', 'EC', 'PR', 'DCC', 'FTOPSIS']
+[ok] figF3_rankfreq.png
+[ok] figF3_rankfreq_full.png
+[ok] figF3_granularity.png
+DONE

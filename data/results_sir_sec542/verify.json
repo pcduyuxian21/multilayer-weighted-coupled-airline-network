@@ -1,0 +1,17 @@
+{
+ "generated_at": "2026-09-19 18:47:59",
+ "scope": "仅 round_860（作者 2026-09-19 指令：只保留 round_860）",
+ "seed_lock_file": "results_sir_batch_until_stop/SEED_LOCK.json",
+ "rounds": [
+  {
+   "round": 860,
+   "seed": "28036077475087853155928380640416155388",
+   "dir": "paper_output_unified_noPC_MC/results_sir_batch_until_stop/best_rounds/round_860",
+   "n_neg_judge": 10,
+   "mean_delta": -0.022013333333333333,
+   "consistent": true,
+   "verified_by": "reproduce_round860.py（md5 逐字节比对）"
+  }
+ ],
+ "note": "其余轮次（46 / 220 / 1311 / 1664）已按作者指令删除；批跑统计原件归档于 .workbuddy/backup/20260919g/results_sir_batch_until_stop/。"
+}

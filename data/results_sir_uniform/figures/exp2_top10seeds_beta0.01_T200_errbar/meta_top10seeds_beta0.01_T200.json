@@ -1,0 +1,63 @@
+{
+  "experiment": "§5.4.2 Top-10 全量种子多源 SIR 对比",
+  "beta": 0.01,
+  "T": 200,
+  "runs": 40,
+  "seed": 20260831,
+  "gamma0": 0.1,
+  "lam": 0.5,
+  "rho_A": 63.63956547966332,
+  "beta_c": 0.0015713495094801682,
+  "beta_over_beta_c": 6.363956547966332,
+  "n_nodes_supra": 821,
+  "n_edges": 13578,
+  "n_china": 267,
+  "rule": "各方法自身 Top-10 的全部 10 个节点作为 t=0 初始感染源（多源同时感染，两侧各 10 源）",
+  "topk_rule": "方法秩升序，并列时按机场四字码字母序升序",
+  "n_src": 10,
+  "seed_overlap_per_pair": {
+    "DC": 8,
+    "BC": 8,
+    "CC": 9,
+    "EC": 7,
+    "PR": 8,
+    "WKS": 6,
+    "DCC": 9,
+    "PC": 2,
+    "FTOPSIS": 7
+  },
+  "same_source_set_per_pair": {
+    "DC": false,
+    "BC": false,
+    "CC": false,
+    "EC": false,
+    "PR": false,
+    "WKS": false,
+    "DCC": false,
+    "PC": false,
+    "FTOPSIS": false
+  },
+  "settle99_median": 77.0,
+  "errbar_file": "band_top10seeds_beta0.01_T200.csv",
+  "errbar_def": "每条曲线逐时间步给出 mean / sd（重复间标准差, ddof=1）/ se（sd/sqrt(RUNS)）及 mean±sd、mean±se 上下界，供误差棒绘图",
+  "null_check_same_source_set": {
+    "DC/PR": {
+      "delta_end": -0.011205846528623664,
+      "two_se": 0.01664131700363336,
+      "ratio_abs_over_2se": 0.6733749814499087,
+      "max_abs_delta": 0.011205846528623664,
+      "argmax_t": 180
+    }
+  },
+  "null_check_ours_side": {
+    "end_min": 0.46757003654080387,
+    "end_max": 0.48629719853836784,
+    "end_mean": 0.4761402084179186,
+    "end_sd": 0.005610057896047028,
+    "pooled_n": 360,
+    "pooled_end_mean": 0.47614020841791854,
+    "pooled_end_sd": 0.03760299457282432,
+    "pooled_end_se": 0.0019818518282179193
+  },
+  "note": "与 run_sir_diffseeds_beta001_T200.py 同建网、同动力学、同随机种子与重复次数；唯一差别是种子集合：该版用两方法 Top-10 的对称差，本版用各方法 Top-10 全集（各 10 源）。"
+}

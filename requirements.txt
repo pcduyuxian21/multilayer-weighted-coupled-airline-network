@@ -1,0 +1,12 @@
+# Core scientific stack (versions pinned to the archived runs, Python 3.10)
+numpy==2.2.6
+pandas==2.3.3
+networkx==3.4.2
+scipy==1.15.3
+matplotlib==3.10.8
+
+# Only required to regenerate figures/editable/fig01_framework.pptx
+python-pptx==1.0.2
+
+# Only required to re-parse the raw xlsx inputs in build_network_real.py
+openpyxl>=3.1

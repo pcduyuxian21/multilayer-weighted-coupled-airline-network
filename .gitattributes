@@ -1,0 +1,11 @@
+# Normalise line endings so the scripts behave identically on Windows, macOS and Linux
+* text=auto eol=lf
+
+# Binary assets
+*.pdf   binary
+*.png   binary
+*.docx  binary
+*.xlsx  binary
+*.pptx  binary
+*.dat   binary
+*.npy   binary

@@ -1,0 +1,252 @@
+已写入 E:\WorkBuddy\working\paper\paper_1\paper_output_unified_noPC_MC\code\math_phrases.json：190 条公式映射
+
+====================================================================================================
+【采纳的公式映射】原文  ->  LaTeX
+====================================================================================================
+  'c_i = ω_Q · q̃_i + ω_r · r̃_i + ω_M · (1 − mct̃_i)                              (5)' -> c_{i} = \omega _{Q}  \cdot  \tilde{q}_{i} + \omega _{r}  \cdot  \tilde{r}_{i} + \omega _{M}  \cdot  (1 - \tilde{mct}_{i})                              (5)
+  "w^C_ij = β1·t̃_ij + β2·p̃_ij + β3·(1 − f'_ij),  β1 + β2 + β3 = 1              (4)" -> w^{C}_{ij} = \beta _{1} \cdot \tilde{t}_{ij} + \beta _{2} \cdot \tilde{p}_{ij} + \beta _{3} \cdot (1 - f'_{ij}),  \beta _{1} + \beta _{2} + \beta _{3} = 1              (4)
+  "E(G) = 1/[N'·(N' − 1)] · Σ_(i≠j∈V') 1/d_ij                                  (13)" -> E(G) = 1/[N' \cdot (N' - 1)]  \cdot  \sum _{i \neq j \in V'} 1/d_{ij}                                  (13)
+  "ΔL_(j,l') = L_(i,l)·L_(j,l') / Σ_(k,l'')∈N(i,l) L_(k,l'')                   (10)" -> \Delta L_{j,l'} = L_{i,l} \cdot L_{j,l'} / \sum _{k,l''} \in N(i,l) L_{k,l''}                   (10)
+  'BC^l_i = Σ_(s≠i≠t) σ_st(i)/σ_st                                             (8)' -> BC^{l}_{i} = \sum _{s \neq i \neq t} \sigma _{st}(i)/\sigma _{st}                                             (8)
+  'CC_i = d⁻_i/(d⁺_i + d⁻_i)                                                  (12)' -> CC_{i} = d^{-}_{i}/(d^{+}_{i} + d^{-}_{i})                                                  (12)
+  'C_j = σ_j·Σ_k(1 − r_jk),  w_j = C_j/Σ_k C_k                                (11)' -> C_{j} = \sigma _{j} \cdot \sum _{k}(1 - r_{jk}),  w_{j} = C_{j}/\sum _{k} C_{k}                                (11)
+  'MEC_i = Σ_l v_(i,l)                                                         (9)' -> MEC_{i} = \sum _{l} v_{i,l}                                                         (9)
+  "w^F_ij = α1·f'_ij + α2·q'_ij,  α1 + α2 = 1                                  (3)" -> w^{F}_{ij} = \alpha _{1} \cdot f'_{ij} + \alpha _{2} \cdot q'_{ij},  \alpha _{1} + \alpha _{2} = 1                                  (3)
+  'ω_dom ∝ Σ pax_dom,  ω_int ∝ Σ pax_int,  ω_cargo ∝ λ · Σ cargo_year          (6)' -> \omega _{dom}  \propto  \sum  pax_{dom},  \omega _{int}  \propto  \sum  pax_{int},  \omega _{cargo}  \propto  \lambda   \cdot  \sum  cargo_{year}          (6)
+  'MDC_i = Σ_l ω_l·k^l_i/(N_l − 1) + η·c_i                                    (7)' -> MDC_{i} = \sum _{l} \omega _{l} \cdot k^{l}_{i}/(N_{l} - 1) + \eta  \cdot c_{i}                                    (7)
+  "x'_ij = (x_ij − x_min)/(x_max − x_min)                                    (2)" -> x'_{ij} = (x_{ij} - x_{\min })/(x_{\max } - x_{\min })                                    (2)
+  "x'_ij = (x_max − x_ij)/(x_max − x_min)                                    (1)" -> x'_{ij} = (x_{\max } - x_{ij})/(x_{\max } - x_{\min })                                    (1)
+  '_0^(K/N) ρ(x) dx ≈ Σ_(t=1..K) [(ρ_(t−1) + ρ_t)/2]·(x_t − x_(t−1))      (15)' -> _0^{K/N} \rho (x) dx  \approx  \sum _{t=1..K} [(\rho _{t-1} + \rho _{t})/2] \cdot (x_{t} - x_{t-1})      (15)
+  'ω_dom = 0.633,  ω_int = 0.062,  ω_cargo = 0.305'            -> \omega _{dom} = 0.633,  \omega _{int} = 0.062,  \omega _{cargo} = 0.305
+  'ρ_t = E(G_t)/E(G_0),  x_t = t/N,  t = 0, 1,'                -> \rho _{t} = E(G_{t})/E(G_{0}),  x_{t} = t/N,  t = 0, 1,
+  '- q̃_i = ln(1+Q_i) / max_j ln(1+Q_j)'                       -> - \tilde{q}_{i} = \ln (1+Q_{i}) / \max _{j} \ln (1+Q_{j})
+  'γ_i = γ_0·(1 − λ·L̃_i)/(1 − λ·E[L̃])'                       -> \gamma _{i} = \gamma _{0} \cdot (1 - \lambda  \cdot \tilde{L}_{i})/(1 - \lambda  \cdot E[\tilde{L}])
+  'Δload(n) = load(f) · load(n) / L_n'                         -> \Delta load(n) = load(f)  \cdot  load(n) / L_{n}
+  'β ∈ {0.05, 0.06, 0.07, 0.08, 0.10}'                         -> \beta   \in  {0.05, 0.06, 0.07, 0.08, 0.10}
+  'LCC_drop_i = 1 − LCC_i/LCC_0'                               -> LCC_{drop_i} = 1 - LCC_{i}/LCC_{0}
+  'v_ij = w_j·r_ij/√(Σ_i r²_ij)'                               -> v_{ij} = w_{j} \cdot r_{ij}/\sqrt{\sum _{i} r^{2}_{ij}}
+  '= {S, R, E_drop, LCC_drop}'                                 -> = {S, R, E_{drop}, LCC_{drop}}
+  'C_(i,l) = (1 + ε)·L_(i,l)'                                  -> C_{i,l} = (1 + \varepsilon ) \cdot L_{i,l}
+  'M = (G_D, G_I, G_C, E_IC)'                                  -> M = (G_{D}, G_{I}, G_{C}, E_{IC})
+  '{S, R, E_drop, LCC_drop}'                                   -> {S, R, E_{drop}, LCC_{drop}}
+  'β_c ≈ γ_0/ρ(A) ≈ 0.0016'                                    -> \beta _{c}  \approx  \gamma _{0}/\rho (A)  \approx  0.0016
+  'E_drop_i = 1 − E_i/E_0'                                     -> E_{drop_i} = 1 - E_{i}/E_{0}
+  'MBC_i = Σ_l ω_l·BC^l_i'                                     -> MBC_{i} = \sum _{l} \omega _{l} \cdot BC^{l}_{i}
+  '[q̃_i, r̃_i, 1−mct̃_i]'                                     -> [\tilde{q}_{i}, \tilde{r}_{i}, 1-\tilde{mct}_{i}]
+  'cap(n) = (1+ε)·load(n)'                                     -> cap(n) = (1+\varepsilon ) \cdot load(n)
+  'β_ij = β_0·w_ij/w_max'                                      -> \beta _{ij} = \beta _{0} \cdot w_{ij}/w_{\max }
+  's_t = |C_max(G_t)|/N'                                       -> s_{t} = |C_{\max }(G_{t})|/N
+  'w3 = [w_T, w_F, w_D]'                                       -> w_{3} = [w_{T}, w_{F}, w_{D}]
+  'G = {G_D, G_I, G_C}'                                        -> G = {G_{D}, G_{I}, G_{C}}
+  'S/R/E_drop/LCC_drop'                                        -> S/R/E_{drop}/LCC_{drop}
+  'w_D = 1 − w_T − w_F'                                        -> w_{D} = 1 - w_{T} - w_{F}
+  'x_t − x_(t−1) = 1/N'                                        -> x_{t} - x_{t-1} = 1/N
+  '3. E_drop/LCC_drop'                                         -> 3. E_{drop}/LCC_{drop}
+  'k^l_i = Σ_j w^l_ij'                                         -> k^{l}_{i} = \sum _{j} w^{l}_{ij}
+  'τ ∈ [0.526, 0.610]'                                         -> \tau   \in  [0.526, 0.610]
+  "p̃_ij = 1 − p'_ij"                                          -> \tilde{p}_{ij} = 1 - p'_{ij}
+  "t̃_ij = 1 − t'_ij"                                          -> \tilde{t}_{ij} = 1 - t'_{ij}
+  '1500 + 0.45 × km'                                           -> 1500 + 0.45  \times  km
+  'G_C = (V_C, E_C)'                                           -> G_{C} = (V_{C}, E_{C})
+  'G_D = (V_D, E_D)'                                           -> G_{D} = (V_{D}, E_{D})
+  'G_I = (V_I, E_I)'                                           -> G_{I} = (V_{I}, E_{I})
+  'X = [x_ij]_(N×3)'                                           -> X = [x_{ij}]_{N \times 3}
+  'w3=[w_T,w_F,w_D]'                                           -> w_{3}=[w_{T},w_{F},w_{D}]
+  '{(s, l) | l ∈ L}'                                           -> {(s, l) | l  \in  L}
+  'β ∈ [0.01, 0.10]'                                           -> \beta   \in  [0.01, 0.10]
+  'β ∈ [0.02, 0.10]'                                           -> \beta   \in  [0.02, 0.10]
+  'β ∈ [0.05, 0.10]'                                           -> \beta   \in  [0.05, 0.10]
+  'β ∈ {0.01, 0.02,'                                           -> \beta   \in  {0.01, 0.02,
+  '200 + 0.75 × km'                                            -> 200 + 0.75  \times  km
+  'E_drop/LCC_drop'                                            -> E_{drop}/LCC_{drop}
+  'L_n = Σ load(n)'                                            -> L_{n} = \sum  load(n)
+  'W_D = [w^D_ij]'                                             -> W_{D} = [w^{D}_{ij}]
+  'β1 = β2 = 0.35'                                             -> \beta _{1} = \beta _{2} = 0.35
+  '- LCC_drop(s)'                                              -> - LCC_{drop}(s)
+  'A·v = λ_max·v'                                              -> A \cdot v = \lambda _{\max } \cdot v
+  'E_sup/E_sup,0'                                              -> E_{sup}/E_{sup},0
+  'R_i = |A_i|/N'                                              -> R_{i} = |A_{i}|/N
+  'SIR τ = 0.505'                                              -> SIR \tau  = 0.505
+  'S_i = |F_i|/N'                                              -> S_{i} = |F_{i}|/N
+  'l ∈ {D, I, C}'                                              -> l  \in  {D, I, C}
+  'Σ_k(1 − r_jk)'                                              -> \sum _{k}(1 - r_{jk})
+  'β = 0.01–0.04'                                              -> \beta  = 0.01-0.04
+  'x ∈ [0, K/N]'                                               -> x  \in  [0, K/N]
+  'Δτ = +0.0286'                                               -> \Delta \tau  = +0.0286
+  'Δτ = +0.0316'                                               -> \Delta \tau  = +0.0316
+  'β_c ≈ 0.0016'                                               -> \beta _{c}  \approx  0.0016
+  'ρ(A) = 63.64'                                               -> \rho (A) = 63.64
+  'ρ_t ∈ [0, 1]'                                               -> \rho _{t}  \in  [0, 1]
+  "(1 − f'_ij)"                                                -> (1 - f'_{ij})
+  '- E_drop(s)'                                                -> - E_{drop}(s)
+  "N'·(N' − 1)"                                                -> N' \cdot (N' - 1)
+  'ω_C = 0.305'                                                -> \omega _{C} = 0.305
+  'ω_D = 0.633'                                                -> \omega _{D} = 0.633
+  'ω_I = 0.062'                                                -> \omega _{I} = 0.062
+  '(1−mct̃_i)'                                                 -> (1-\tilde{mct}_{i})
+  '(x_t, ρ_t)'                                                 -> (x_{t}, \rho _{t})
+  '- β = 0.10'                                                 -> - \beta  = 0.10
+  '1/d_ij = 0'                                                 -> 1/d_{ij} = 0
+  'τ = 0.4942'                                                 -> \tau  = 0.4942
+  'τ = 0.5457'                                                 -> \tau  = 0.5457
+  'τ = 0.5690'                                                 -> \tau  = 0.5690
+  'v_1, v_2,'                                                  -> v_{1}, v_{2},
+  'w_D < 0.6'                                                  -> w_{D} < 0.6
+  'w_F > 0.2'                                                  -> w_{F} > 0.2
+  'β_0 = 1.0'                                                  -> \beta _{0} = 1.0
+  'γ_0 = 0.1'                                                  -> \gamma _{0} = 0.1
+  'τ = 0.505'                                                  -> \tau  = 0.505
+  '- mct̃_i'                                                   -> - \tilde{mct}_{i}
+  'C_max(·)'                                                   -> C_{\max }( \cdot )
+  'LCC_drop'                                                   -> LCC_{drop}
+  'cp_w·c_i'                                                   -> cp_{w} \cdot c_{i}
+  'dyn_full'                                                   -> dyn_{full}
+  'α1 = 0.4'                                                   -> \alpha _{1} = 0.4
+  'α2 = 0.6'                                                   -> \alpha _{2} = 0.6
+  'β = 0.01'                                                   -> \beta  = 0.01
+  'β = 0.02'                                                   -> \beta  = 0.02
+  'β = 0.08'                                                   -> \beta  = 0.08
+  'β = 0.09'                                                   -> \beta  = 0.09
+  'β = 0.10'                                                   -> \beta  = 0.10
+  'β ≤ 0.03'                                                   -> \beta   \leq  0.03
+  'β ≥ 0.01'                                                   -> \beta   \geq  0.01
+  'β ≥ 0.05'                                                   -> \beta   \geq  0.05
+  'β3 = 0.3'                                                   -> \beta _{3} = 0.3
+  'τ ≥ 0.90'                                                   -> \tau   \geq  0.90
+  'ω_M=0.25'                                                   -> \omega _{M}=0.25
+  'ω_r=0.25'                                                   -> \omega _{r}=0.25
+  'G_0 = G'                                                    -> G_{0} = G
+  'L_(i,l)'                                                    -> L_{i,l}
+  't ≈ 150'                                                    -> t  \approx  150
+  'ε = 0.3'                                                    -> \varepsilon  = 0.3
+  'λ = 0.5'                                                    -> \lambda  = 0.5
+  'ρ_0 = 1'                                                    -> \rho _{0} = 1
+  'ω_Q=0.5'                                                    -> \omega _{Q}=0.5
+  '- r̃_i'                                                     -> - \tilde{r}_{i}
+  '0.35·N'                                                     -> 0.35 \cdot N
+  'E_drop'                                                     -> E_{drop}
+  'K ≤ 30'                                                     -> K  \leq  30
+  'flow_w'                                                     -> flow_{w}
+  'w^C_ij'                                                     -> w^{C}_{ij}
+  'w^D_ij'                                                     -> w^{D}_{ij}
+  'w^F_ij'                                                     -> w^{F}_{ij}
+  'ε=0.05'                                                     -> \varepsilon =0.05
+  'λ = 10'                                                     -> \lambda  = 10
+  'ρ(200)'                                                     -> \rho (200)
+  '≈ 0.99'                                                     -> \approx  0.99
+  ', v_K'                                                      -> , v_{K}
+  ', v_t'                                                      -> , v_{t}
+  'LCC_0'                                                      -> LCC_{0}
+  'LCC_i'                                                      -> LCC_{i}
+  'SIR τ'                                                      -> SIR \tau
+  "f'_ij"                                                      -> f'_{ij}
+  "q'_ij"                                                      -> q'_{ij}
+  'ε=0.1'                                                      -> \varepsilon =0.1
+  'ε=0.3'                                                      -> \varepsilon =0.3
+  '≈ 7.8'                                                      -> \approx  7.8
+  '≥1000'                                                      -> \geq 1000
+  'C_DC'                                                       -> C_{DC}
+  'C_DI'                                                       -> C_{DI}
+  'C_IC'                                                       -> C_{IC}
+  'E_IC'                                                       -> E_{IC}
+  'd_ij'                                                       -> d_{ij}
+  'd⁺_i'                                                       -> d^{+}_{i}
+  'd⁻_i'                                                       -> d^{-}_{i}
+  'q_ij'                                                       -> q_{ij}
+  '≈ 78'                                                       -> \approx  78
+  '- ε'                                                        -> - \varepsilon
+  '- η'                                                        -> - \eta
+  '- λ'                                                        -> - \lambda
+  'A_i'                                                        -> A_{i}
+  'C_j'                                                        -> C_{j}
+  'D_i'                                                        -> D_{i}
+  'E_0'                                                        -> E_{0}
+  'E_i'                                                        -> E_{i}
+  'F_i'                                                        -> F_{i}
+  'G_t'                                                        -> G_{t}
+  'Q_i'                                                        -> Q_{i}
+  'T_i'                                                        -> T_{i}
+  'W_C'                                                        -> W_{C}
+  'W_D'                                                        -> W_{D}
+  'W_I'                                                        -> W_{I}
+  'c_i'                                                        -> c_{i}
+  's_t'                                                        -> s_{t}
+  'w_D'                                                        -> w_{D}
+  'w_F'                                                        -> w_{F}
+  'w_T'                                                        -> w_{T}
+  'w_j'                                                        -> w_{j}
+  'x_t'                                                        -> x_{t}
+  'γ_0'                                                        -> \gamma _{0}
+  'γ_i'                                                        -> \gamma _{i}
+  'ρ_t'                                                        -> \rho _{t}
+  'ρdt'                                                        -> \rho dt
+  'σ_i'                                                        -> \sigma _{i}
+  'σ_j'                                                        -> \sigma _{j}
+  'ω_l'                                                        -> \omega _{l}
+  '|Δ'                                                         -> |\Delta
+  'Δτ'                                                         -> \Delta \tau
+  '×'                                                          -> \times
+  'Δ'                                                          -> \Delta
+  'β'                                                          -> \beta
+  'ε'                                                          -> \varepsilon
+  'η'                                                          -> \eta
+  'λ'                                                          -> \lambda
+  'σ'                                                          -> \sigma
+  'τ'                                                          -> \tau
+
+====================================================================================================
+【未采纳（保持纯文本）】
+====================================================================================================
+  [3] 'Kendall τ'  (显式排除)
+  [107] 'MCT ≤'  (显式排除)
+  [107] '≤ MACT'  (显式排除)
+  [112] 'Kendall τ = 0.706'  (显式排除)
+  [112] 'Kendall τ = 0.978'  (显式排除)
+  [184] 'Kendall τ'  (显式排除)
+  [194] 'Kendall τ'  (显式排除)
+  [242] 'Kendall τ'  (显式排除)
+  [271] 'Kendall τ'  (显式排除)
+  [279] 'Kendall τ'  (显式排除)
+  [281] 'Kendall τ'  (显式排除)
+  [309] 'Kendall'  (显式排除)
+  [348] 'Kendall τ'  (显式排除)
+  [382] 'Kendall τ(F,K) = −0.949'  (显式排除)
+  [439] 'Kendall τ'  (显式排除)
+  [439] 'Kendall τ'  (显式排除)
+  [439] 'Kendall τ = 0.978'  (显式排除)
+  [443] 'Kendall τ'  (显式排除)
+  [443] 'Kendall τ = 0.978'  (显式排除)
+  [445] 'Kendall τ'  (显式排除)
+  [451] 'Kendall τ'  (显式排除)
+  [493] 'Kendall τ = 0.569'  (显式排除)
+  [5] 'code/run_experiments_real.py'  (含英文单词 ['code', 'experiments', 'real'])
+  [5] 'code/unified_eval.py'  (含英文单词 ['code', 'unified', 'eval'])
+  [5] 'code/recompute_sir_benchmark.py'  (含英文单词 ['code', 'recompute', 'benchmark'])
+  [5] 'code/run_fig9_topk.py'  (含英文单词 ['code', 'topk'])
+  [6] 'results_real/'  (含英文单词 ['results', 'real'])
+  [6] 'results_sir_uniform/'  (含英文单词 ['results', 'uniform'])
+  [6] 'results_fig3_fig9/'  (含英文单词 ['results'])
+  [6] 'figures_real/'  (含英文单词 ['figures', 'real'])
+  [28] 'results_real/'  (含英文单词 ['results', 'real'])
+  [28] 'results_sir_uniform/'  (含英文单词 ['results', 'uniform'])
+  [28] 'results_fig3_fig9/'  (含英文单词 ['results'])
+  [105] 'multilayer_cascade_failure_batch'  (含英文单词 ['multilayer', 'cascade', 'failure', 'batch'])
+  [133] '- Kendall τ'  (含英文单词 ['kendall'])
+  [134] 'Kendall τ'  (显式排除)
+  [230] 'Kendall τ'  (显式排除)
+  [232] 'Kendall τ'  (显式排除)
+  [292] 'Kendall τ'  (显式排除)
+  [326] 'Kendall τ(F,K) = −0.949'  (显式排除)
+  [359] 'Kendall τ'  (显式排除)
+  [371] '≤ 9%'  (含百分号)
+  [412] 'Kendall τ ≥ 0.95'  (显式排除)
+  [413] 'Kendall τ ≥ 0.90'  (显式排除)
+  [414] 'Kendall τ'  (显式排除)
+  [415] 'Kendall τ = 0.978'  (显式排除)
+  [416] 'Kendall τ ≥ 0.97'  (显式排除)
+  [449] 'Kendall τ'  (显式排除)
+  [454] 'Kendall τ'  (显式排除)
+  [463] 'Kendall τ'  (显式排除)
+  [477] 'Kendall τ'  (显式排除)
+  [512] 'Kendall τ'  (显式排除)
+  [520] 'Kendall τ'  (显式排除)

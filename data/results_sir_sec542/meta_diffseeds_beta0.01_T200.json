@@ -1,0 +1,67 @@
+{
+  "experiment": "§5.4.2 差异种子多源 SIR（停止条件批量重跑的停机轮）",
+  "stop_round": 860,
+  "randomness": {
+    "seed_mode": "locked",
+    "seed_used": "28036077475087853155928380640416155388",
+    "replay_cmd": "SIR_SEED=28036077475087853155928380640416155388 python run_sir_diffseeds_rand.py",
+    "hardcoded": true,
+    "seed_lock_file": "paper_output_unified_noPC_MC/results_sir_batch_until_stop/SEED_LOCK.json",
+    "lock_note": "作者 2026-09-19 指令：本轮的熵种子已锁定写死，今后可精确复现；批跑统计已从交付树清除并归档。"
+  },
+  "params": {
+    "beta": 0.01,
+    "T": 200,
+    "RUNS": 40,
+    "gamma0": 0.1,
+    "lam": 0.5,
+    "K": 10,
+    "pairs": [
+      "DC",
+      "BC",
+      "CC",
+      "EC",
+      "PR",
+      "WKS",
+      "EDCC",
+      "PC",
+      "MVC",
+      "DCC",
+      "MC",
+      "FTOPSIS"
+    ],
+    "exempt": [
+      "MC"
+    ]
+  },
+  "beta": 0.01,
+  "T": 200,
+  "runs": 40,
+  "gamma0": 0.1,
+  "lam": 0.5,
+  "K": 10,
+  "baselines": [
+    "DC",
+    "BC",
+    "CC",
+    "EC",
+    "PR",
+    "WKS",
+    "EDCC",
+    "PC",
+    "MVC",
+    "DCC",
+    "MC",
+    "FTOPSIS"
+  ],
+  "n_baselines": 12,
+  "n_methods": 13,
+  "rho_A": 63.63956547966332,
+  "beta_c": 0.0015713495094801682,
+  "beta_over_beta_c": 6.363956547966332,
+  "n_nodes_supra": 821,
+  "n_edges": 13578,
+  "errbar_file": "band_diffseeds_beta0.01_T200.csv",
+  "errbar_def": "每条曲线逐时间步 mean / sd（重复间标准差 ddof=1）/ se（sd/sqrt(RUNS)）",
+  "meta_note": "rho_A / beta_c 为与轮次无关的网络固有量，按主脚本同一公式现算后补齐；批跑本体的 meta 不含这些键。"
+}

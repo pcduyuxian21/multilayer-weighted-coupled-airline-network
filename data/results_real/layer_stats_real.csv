@@ -1,0 +1,4 @@
+﻿layer,nodes,edges,avg_degree,density,avg_clustering
+dom,267,4118,30.85,0.116,0.0123
+int,303,1304,8.61,0.0285,0.0
+cargo,251,1034,8.24,0.033,0.0075

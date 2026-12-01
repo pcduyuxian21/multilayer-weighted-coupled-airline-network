@@ -1,0 +1,33 @@
+{
+  "rmax": 10,
+  "rmax_wide": 300,
+  "methods": [
+    "OURS",
+    "DC",
+    "BC",
+    "CC",
+    "EC",
+    "PR",
+    "WKS",
+    "EDCC",
+    "PC",
+    "DCC",
+    "FTOPSIS"
+  ],
+  "scopes": {
+    "CN267": {
+      "label": "中国机场全样本（267）",
+      "n": 267
+    },
+    "CN_INT": {
+      "label": "国际客运层中国机场",
+      "n": 83
+    },
+    "CN_CARGO": {
+      "label": "货运层中国机场",
+      "n": 80
+    }
+  },
+  "rank_rule": "dense rank by descending centrality value",
+  "node_set": "china_nodes of results_sir_uniform (beta=0.1 run)"
+}

@@ -1,0 +1,118 @@
+[23:14:48] 加载真实数据并构建多层网络...
+[23:14:49] 超图就绪：821 节点, 6789 边
+[23:14:49] 读取既有排名矩阵（复用 rankings_real.csv，保证与主实验一致）...
+[23:14:49] 方法集（9 种）: ['OURS', 'DC', 'BC', 'CC', 'WKS', 'EC', 'PR', 'EDCC', 'FTOPSIS']
+[23:14:49] 计算新基准 σ（SI/SIR/IC，β0=1.0）...
+[23:15:38] σ 唯一值: SI=263, SIR=256, IC=207
+[23:15:38] 计算 Kendall τ 与显著性检验...
+[23:15:38] SI  τ 前5: {'WKS': 0.919, 'DC': 0.918, 'PR': 0.872, 'EC': 0.857, 'OURS': 0.81}
+[23:15:38] SIR τ 前5: {'WKS': 0.855, 'DC': 0.849, 'PR': 0.816, 'EC': 0.809, 'OURS': 0.774}
+[23:15:38] IC  τ 前5: {'WKS': 0.786, 'DC': 0.78, 'EC': 0.775, 'PR': 0.753, 'OURS': 0.727}
+[23:15:38] OURS vs SI σ 的 bootstrap τ = 0.809 [0.781, 0.836]
+[23:15:39] OURS vs WKS 置换检验: Δτ=-0.1094, p=1.0000
+[23:15:41] OURS vs WKS (SIR) 置换检验: Δτ=-0.0812, p=1.0000
+[23:15:42] OURS vs WKS (IC) 置换检验: Δτ=-0.0590, p=1.0000
+[23:15:42] 调用 topk_spreading_models.py ...
+[23:15:45] 加载真实数据并构建超图...
+[23:15:46] 超图: 821 节点, 6789 边
+[23:15:46] 参与比较的方法（9 种）: ['OURS', 'DC', 'BC', 'CC', 'WKS', 'EC', 'PR', 'EDCC', 'FTOPSIS']
+[23:15:46] ===== SI 模型（beta0=1.0, gamma0=None, runs=40）=====
+[23:15:48]   OURS      最终覆盖率 = 0.7061
+[23:15:49]   DC        最终覆盖率 = 0.7066
+[23:15:51]   BC        最终覆盖率 = 0.7052
+[23:15:53]   CC        最终覆盖率 = 0.7073
+[23:15:54]   WKS       最终覆盖率 = 0.7058
+[23:15:56]   EC        最终覆盖率 = 0.7075
+[23:15:58]   PR        最终覆盖率 = 0.7070
+[23:16:00]   EDCC      最终覆盖率 = 0.7056
+[23:16:01]   FTOPSIS   最终覆盖率 = 0.7065
+[23:16:01] ===== SIR 模型（beta0=1.0, gamma0=0.1, runs=20）=====
+[23:16:02]   OURS      最终覆盖率 = 0.5811
+[23:16:03]   DC        最终覆盖率 = 0.5808
+[23:16:04]   BC        最终覆盖率 = 0.5800
+[23:16:05]   CC        最终覆盖率 = 0.5811
+[23:16:06]   WKS       最终覆盖率 = 0.5771
+[23:16:07]   EC        最终覆盖率 = 0.5776
+[23:16:08]   PR        最终覆盖率 = 0.5785
+[23:16:09]   EDCC      最终覆盖率 = 0.5790
+[23:16:10]   FTOPSIS   最终覆盖率 = 0.5794
+[23:16:10] ===== IC 模型（beta0=1.0, gamma0=None, runs=20）=====
+[23:16:10]   OURS      最终覆盖率 = 0.2686
+[23:16:10]   DC        最终覆盖率 = 0.2684
+[23:16:10]   BC        最终覆盖率 = 0.2612
+[23:16:10]   CC        最终覆盖率 = 0.2701
+[23:16:11]   WKS       最终覆盖率 = 0.2652
+[23:16:11]   EC        最终覆盖率 = 0.2705
+[23:16:11]   PR        最终覆盖率 = 0.2704
+[23:16:11]   EDCC      最终覆盖率 = 0.2701
+[23:16:12]   FTOPSIS   最终覆盖率 = 0.2696
+[23:16:12] 
+各方法 Top-10 种子最终覆盖率：
+               SI       SIR        IC
+EC       0.707512  0.577625  0.270542
+CC       0.707299  0.581084  0.270091
+PR       0.707031  0.578520  0.270396
+DC       0.706629  0.580816  0.268380
+FTOPSIS  0.706452  0.579385  0.269580
+OURS     0.706118  0.581054  0.268581
+WKS      0.705761  0.577058  0.265195
+EDCC     0.705582  0.578971  0.270146
+BC       0.705219  0.580043  0.261236
+[23:16:12] 
+各模型覆盖率排名：
+         SI  SIR  IC
+EC        1    8   1
+CC        2    1   4
+PR        3    7   2
+DC        4    3   7
+FTOPSIS   5    5   5
+OURS      6    2   6
+WKS       7    9   8
+EDCC      8    6   3
+BC        9    4   9
+E:\WorkBuddy\working\paper\paper_1\paper_output_A\code\topk_spreading_models.py:236: UserWarning: Glyph 8320 (\N{SUBSCRIPT ZERO}) missing from font(s) Microsoft YaHei.
+  plt.tight_layout()
+E:\WorkBuddy\working\paper\paper_1\paper_output_A\code\topk_spreading_models.py:237: UserWarning: Glyph 8320 (\N{SUBSCRIPT ZERO}) missing from font(s) Microsoft YaHei.
+  plt.savefig(f"{FIG}/{fname}", dpi=200)
+[23:16:12] 图已保存: E:\WorkBuddy\working\paper\paper_1\paper_output_A/figures_real/fig5a_si.png
+[23:16:12] 图已保存: E:\WorkBuddy\working\paper\paper_1\paper_output_A/figures_real/fig5b_sir.png
+[23:16:12] 图已保存: E:\WorkBuddy\working\paper\paper_1\paper_output_A/figures_real/fig5c_ic.png
+[23:16:12] 完成。
+[23:16:13] 调用 param_sensitivity.py ...
+[23:16:15] 加载真实数据并构建多层网络...
+[23:16:16] 网络就绪：物理节点 551，中国机场 267，超图 821 节点
+[23:16:16] 读取主实验排名矩阵（复用同一份排名，保证各表结果一致）...
+[23:16:16] 排序矩阵就绪：267 个中国机场 × 9 种方法: ['OURS', 'DC', 'BC', 'CC', 'WKS', 'EC', 'PR', 'EDCC', 'FTOPSIS']
+[23:16:38] SI  β0=0.150 | OURS τ=0.781 排名 5/9 | 最优基线 EC τ=0.846 | 平均感染比例=0.108 | 22s
+[23:17:05] SI  β0=0.300 | OURS τ=0.806 排名 5/9 | 最优基线 WKS τ=0.898 | 平均感染比例=0.238 | 27s
+[23:17:36] SI  β0=0.550 | OURS τ=0.809 排名 5/9 | 最优基线 WKS τ=0.919 | 平均感染比例=0.376 | 30s
+[23:18:08] SI  β0=0.850 | OURS τ=0.806 排名 5/9 | 最优基线 WKS τ=0.923 | 平均感染比例=0.480 | 33s
+[23:18:42] SI  β0=1.000 | OURS τ=0.810 排名 5/9 | 最优基线 WKS τ=0.919 | 平均感染比例=0.518 | 34s
+[23:19:17] SI  β0=1.400 | OURS τ=0.806 排名 5/9 | 最优基线 WKS τ=0.923 | 平均感染比例=0.590 | 35s
+[23:19:53] SI  β0=1.900 | OURS τ=0.805 排名 5/9 | 最优基线 WKS τ=0.910 | 平均感染比例=0.646 | 36s
+[23:20:32] SI  β0=2.800 | OURS τ=0.784 排名 5/9 | 最优基线 WKS τ=0.882 | 平均感染比例=0.714 | 38s
+[23:20:40] SIR β0=0.300 | OURS τ=0.745 排名 5/9 | 最优基线 WKS τ=0.798 | 平均感染比例=0.124 | 8s
+[23:20:51] SIR β0=0.550 | OURS τ=0.765 排名 5/9 | 最优基线 WKS τ=0.829 | 平均感染比例=0.212 | 11s
+[23:21:04] SIR β0=0.850 | OURS τ=0.786 排名 5/9 | 最优基线 WKS τ=0.845 | 平均感染比例=0.289 | 13s
+[23:21:18] SIR β0=1.000 | OURS τ=0.774 排名 5/9 | 最优基线 WKS τ=0.855 | 平均感染比例=0.317 | 13s
+[23:21:33] SIR β0=1.650 | OURS τ=0.747 排名 5/9 | 最优基线 WKS τ=0.819 | 平均感染比例=0.413 | 15s
+[23:21:49] SIR β0=2.200 | OURS τ=0.746 排名 5/9 | 最优基线 WKS τ=0.817 | 平均感染比例=0.467 | 16s
+[23:22:07] SIR β0=2.800 | OURS τ=0.709 排名 5/9 | 最优基线 WKS τ=0.788 | 平均感染比例=0.511 | 18s
+[23:22:08] IC  β0=0.100 | OURS τ=0.635 排名 1/9 | 最优基线 DC τ=0.632 | 平均感染比例=0.001 | 0s
+[23:22:08] IC  β0=0.250 | OURS τ=0.622 排名 5/9 | 最优基线 DC τ=0.636 | 平均感染比例=0.004 | 1s
+[23:22:10] IC  β0=0.500 | OURS τ=0.678 排名 5/9 | 最优基线 WKS τ=0.715 | 平均感染比例=0.024 | 1s
+[23:22:12] IC  β0=1.000 | OURS τ=0.727 排名 5/9 | 最优基线 WKS τ=0.786 | 平均感染比例=0.076 | 2s
+[23:22:14] IC  β0=1.500 | OURS τ=0.756 排名 5/9 | 最优基线 WKS τ=0.807 | 平均感染比例=0.116 | 2s
+[23:22:16] IC  β0=2.000 | OURS τ=0.762 排名 5/9 | 最优基线 WKS τ=0.811 | 平均感染比例=0.145 | 2s
+[23:22:16] 汇总: {"SI": {"n_points": 8, "param_range": [0.15, 2.8], "tau_ours_mean": 0.8007437061105964, "tau_ours_std": 0.011652612630783168, "tau_ours_min": 0.7806045682719013, "tau_ours_max": 0.8099134025124006, "rank_ours_min": 5, "rank_ours_max": 5, "rank_ours_median": 5.0, "top10_ours_mean": 0.6543658647990256, "rank10_ours_min": 2, "rank10_ours_max": 7, "mean_sigma_range": [0.1082818979320916, 0.7142429301983967], "baseline": {"param": 1.0, "tau_ours": 0.8099134025124006, "rank_ours": 5, "top10_ours": 0.7122076735688185, "rank10_ours": 5}}, "SIR": {"n_points": 7, "param_range": [0.3, 2.8], "tau_ours_mean": 0.7532314497234001, "tau_ours_std": 0.02492813837611552, "tau_ours_min": 0.7089242327537743, "tau_ours_max": 0.7856036038041514, "rank_ours_min": 5, "rank_ours_max": 5, "rank_ours_median": 5.0, "top10_ours_mean": 0.5745763006786149, "rank10_ours_min": 4, "rank10_ours_max": 7, "mean_sigma_range": [0.12439954016067006, 0.5108148918602052], "baseline": {"param": 1.0, "tau_ours": 0.7737374010674403, "rank_ours": 5, "top10_ours": 0.5789890377588307, "rank10_ours": 4}}, "IC": {"n_points": 6, "param_range": [0.1, 2.0], "tau_ours_mean": 0.6965343182389528, "tau_ours_std": 0.06104901973536613, "tau_ours_min": 0.621549661137632, "tau_ours_max": 0.7624314677942995, "rank_ours_min": 1, "rank_ours_max": 5, "rank_ours_median": 5.0, "top10_ours_mean": 0.18443463256191636, "rank10_ours_min": 3, "rank10_ours_max": 8, "mean_sigma_range": [0.0014509116953381957, 0.1450368829462563], "baseline": {"param": 1.0, "tau_ours": 0.7265166691470153, "rank_ours": 5, "top10_ours": 0.2619549330085262, "rank10_ours": 8}}}
+[23:22:16] 绘制参数敏感性曲线图...
+[23:22:17] 图已保存: E:\WorkBuddy\working\paper\paper_1\paper_output_A/figures_real/fig9_param_sensitivity.png
+[23:22:17] 图已保存: E:\WorkBuddy\working\paper\paper_1\paper_output_A/figures_real/fig9b_tau_gap.png
+[23:22:17] DONE.
+[23:22:17] 传播验证重跑完成。产出文件：
+[23:22:17]   E:\WorkBuddy\working\paper\paper_1\paper_output_A/results_real/sigma_real.csv
+[23:22:17]   E:\WorkBuddy\working\paper\paper_1\paper_output_A/results_real/tau_vs_sigma_real.csv
+[23:22:17]   E:\WorkBuddy\working\paper\paper_1\paper_output_A/results_real/spreading_significance.json
+[23:22:17]   E:\WorkBuddy\working\paper\paper_1\paper_output_A/results_real/top10_spreading_final.csv
+[23:22:17]   E:\WorkBuddy\working\paper\paper_1\paper_output_A/results_real/param_sensitivity.csv
+[23:22:17] DONE.

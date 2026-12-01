@@ -1,0 +1,86 @@
+{
+  "SI": {
+    "n_points": 8,
+    "param_range": [
+      0.15,
+      2.8
+    ],
+    "tau_ours_mean": 0.8007437061105964,
+    "tau_ours_std": 0.011652612630783168,
+    "tau_ours_min": 0.7806045682719013,
+    "tau_ours_max": 0.8099134025124006,
+    "rank_ours_min": 6,
+    "rank_ours_max": 6,
+    "rank_ours_median": 6.0,
+    "top10_ours_mean": 0.6543658647990256,
+    "rank10_ours_min": 2,
+    "rank10_ours_max": 10,
+    "mean_sigma_range": [
+      0.1082818979320916,
+      0.7142429301983966
+    ],
+    "baseline": {
+      "param": 1.0,
+      "tau_ours": 0.8099134025124006,
+      "rank_ours": 6,
+      "top10_ours": 0.7122076735688185,
+      "rank10_ours": 7
+    }
+  },
+  "SIR": {
+    "n_points": 7,
+    "param_range": [
+      0.3,
+      2.8
+    ],
+    "tau_ours_mean": 0.7532314497234001,
+    "tau_ours_std": 0.02492813837611552,
+    "tau_ours_min": 0.7089242327537743,
+    "tau_ours_max": 0.7856036038041514,
+    "rank_ours_min": 6,
+    "rank_ours_max": 7,
+    "rank_ours_median": 6.0,
+    "top10_ours_mean": 0.5745763006786149,
+    "rank10_ours_min": 4,
+    "rank10_ours_max": 10,
+    "mean_sigma_range": [
+      0.12439954016067006,
+      0.5108148918602052
+    ],
+    "baseline": {
+      "param": 1.0,
+      "tau_ours": 0.7737374010674403,
+      "rank_ours": 6,
+      "top10_ours": 0.5789890377588307,
+      "rank10_ours": 5
+    }
+  },
+  "IC": {
+    "n_points": 6,
+    "param_range": [
+      0.1,
+      2.0
+    ],
+    "tau_ours_mean": 0.6965343182389528,
+    "tau_ours_std": 0.06104901973536613,
+    "tau_ours_min": 0.621549661137632,
+    "tau_ours_max": 0.7624314677942995,
+    "rank_ours_min": 1,
+    "rank_ours_max": 6,
+    "rank_ours_median": 6.0,
+    "top10_ours_mean": 0.18443463256191636,
+    "rank10_ours_min": 4,
+    "rank10_ours_max": 11,
+    "mean_sigma_range": [
+      0.0014509116953381957,
+      0.14503688294625627
+    ],
+    "baseline": {
+      "param": 1.0,
+      "tau_ours": 0.7265166691470153,
+      "rank_ours": 6,
+      "top10_ours": 0.2619549330085262,
+      "rank10_ours": 11
+    }
+  }
+}

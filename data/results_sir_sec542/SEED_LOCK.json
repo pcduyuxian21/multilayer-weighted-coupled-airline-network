@@ -1,0 +1,248 @@
+{
+  "lock_version": 1,
+  "kind": "sir_seed_lock",
+  "locked_at": "2026-09-19 18:47:59",
+  "author_instruction": "只保留 round_860，删除其他轮，并锁定写死 round_860 的随机源种子，以便今后可以复现出 round_860 的结果。",
+  "round": 860,
+  "seed": "28036077475087853155928380640416155388",
+  "randomness": {
+    "seed_mode": "locked",
+    "hardcoded": true,
+    "how": "np.random.SeedSequence(int(SEED))；SEED 为十进制字符串，避免经 float64 中转丢精度",
+    "rng_architecture": "同一次实验内跨组共用单条 rng，按 run_group 顺序消耗",
+    "precedence": "SIR_SEED > SIR_LOCK > 熵源现场生成"
+  },
+  "provenance": {
+    "origin": "results_sir_batch_until_stop/batch_rounds.csv 第 860 行的 seed 列（该轮的当轮熵种子）",
+    "selection": "停止条件批跑 2004 轮中判据满足度最高档（10/11）的 5 轮之一，由作者指定保留",
+    "batch_archive": ".workbuddy/backup/20260919g/results_sir_batch_until_stop/",
+    "note": "批跑统计（batch_rounds.csv、符号轨迹等）已按作者 2026-09-19 指令从交付树清除，原件完整归档于 backup，可回滚。"
+  },
+  "params": {
+    "beta": 0.01,
+    "T": 200,
+    "RUNS": 40,
+    "gamma0": 0.1,
+    "lam": 0.5,
+    "K": 10
+  },
+  "network": {
+    "rho_A": 63.63956547966332,
+    "beta_c": 0.0015713495094801682,
+    "n_nodes_supra": 821,
+    "n_edges": 13578
+  },
+  "baselines": [
+    "DC",
+    "BC",
+    "CC",
+    "EC",
+    "PR",
+    "WKS",
+    "EDCC",
+    "PC",
+    "MVC",
+    "DCC",
+    "MC",
+    "FTOPSIS"
+  ],
+  "n_baselines": 12,
+  "n_methods": 13,
+  "exempt": [
+    "MC"
+  ],
+  "judgement": {
+    "rule": "11 个非 MC 基线中 Δ终态 < 0 的个数；MC 由作者显式豁免",
+    "n_neg_judge": 10,
+    "denominator": 11,
+    "positive_non_exempt": [
+      "MVC"
+    ]
+  },
+  "expected": {
+    "mean_delta_all_12": -0.022013333333333333,
+    "mean_delta_judge_11": -0.023142545454545457,
+    "per_baseline": {
+      "DC": {
+        "delta_end": -0.038703,
+        "end_ours": 0.456973,
+        "end_base": 0.41827,
+        "se_ours": 0.013326,
+        "se_base": 0.023318,
+        "t50_ours": 24,
+        "t50_base": 21
+      },
+      "BC": {
+        "delta_end": -0.057795,
+        "end_ours": 0.474056,
+        "end_base": 0.416261,
+        "se_ours": 0.006491,
+        "se_base": 0.024527,
+        "t50_ours": 22,
+        "t50_base": 25
+      },
+      "CC": {
+        "delta_end": -0.01081,
+        "end_ours": 0.41623,
+        "end_base": 0.40542,
+        "se_ours": 0.025027,
+        "se_base": 0.026749,
+        "t50_ours": 30,
+        "t50_base": 32
+      },
+      "EC": {
+        "delta_end": -0.025883,
+        "end_ours": 0.467905,
+        "end_base": 0.442022,
+        "se_ours": 0.007077,
+        "se_base": 0.016757,
+        "t50_ours": 19,
+        "t50_base": 19
+      },
+      "PR": {
+        "delta_end": -0.038368,
+        "end_ours": 0.467814,
+        "end_base": 0.429446,
+        "se_ours": 0.007767,
+        "se_base": 0.020992,
+        "t50_ours": 24,
+        "t50_base": 21
+      },
+      "WKS": {
+        "delta_end": -0.032948,
+        "end_ours": 0.479689,
+        "end_base": 0.446742,
+        "se_ours": 0.005218,
+        "se_base": 0.014485,
+        "t50_ours": 18,
+        "t50_base": 18
+      },
+      "EDCC": {
+        "delta_end": -0.036876,
+        "end_ours": 0.374726,
+        "end_base": 0.33785,
+        "se_ours": 0.032188,
+        "se_base": 0.032563,
+        "t50_ours": 33,
+        "t50_base": 34
+      },
+      "PC": {
+        "delta_end": -0.005146,
+        "end_ours": 0.473203,
+        "end_base": 0.468057,
+        "se_ours": 0.004705,
+        "se_base": 0.007983,
+        "t50_ours": 14,
+        "t50_base": 18
+      },
+      "MVC": {
+        "delta_end": 0.012881,
+        "end_ours": 0.465195,
+        "end_base": 0.478076,
+        "se_ours": 0.005791,
+        "se_base": 0.006616,
+        "t50_ours": 18,
+        "t50_base": 19
+      },
+      "DCC": {
+        "delta_end": -0.011267,
+        "end_ours": 0.407217,
+        "end_base": 0.39595,
+        "se_ours": 0.027987,
+        "se_base": 0.029528,
+        "t50_ours": 29,
+        "t50_base": 24
+      },
+      "MC": {
+        "delta_end": -0.009592,
+        "end_ours": 0.467753,
+        "end_base": 0.458161,
+        "se_ours": 0.006347,
+        "se_base": 0.006564,
+        "t50_ours": 22,
+        "t50_base": 23
+      },
+      "FTOPSIS": {
+        "delta_end": -0.009653,
+        "end_ours": 0.471529,
+        "end_base": 0.461876,
+        "se_ours": 0.005341,
+        "se_base": 0.008724,
+        "t50_ours": 20,
+        "t50_base": 20
+      }
+    },
+    "note": "取自 round_860/diffseeds_*_summary.csv（该文件以 %.6f 落盘），用于人眼核对；机器校验以 artifacts 的 md5 逐字节比对为准。"
+  },
+  "artifacts": {
+    "curves_diffseeds_beta0.01_T200.csv": "354ac971d9cf640ea6b35ceedcc3d7b9",
+    "band_diffseeds_beta0.01_T200.csv": "8518437fc9c3bda48d9b4304a25c1f0b",
+    "diffseeds_beta0.01_T200_summary.csv": "8e1c80042fa5a0ba45f98d474c578aec"
+  },
+  "data_dir": "paper_output_unified_noPC_MC/results_sir_batch_until_stop/best_rounds/round_860",
+  "reproduce": {
+    "primary": "D:/Python/Python310/python.exe _explore_13m/code/reproduce_round860.py",
+    "alternate": "SIR_LOCK=1 D:/Python/Python310/python.exe _explore_13m/code/run_sir_diffseeds_rand.py",
+    "check": "复现脚本会重跑该轮并与本文件 artifacts 的 md5 逐字节比对，输出 PASS/FAIL",
+    "cost": "单轮 ≈15 s CPU（12 组 × 双侧 × RUNS=40 × T=200）"
+  },
+  "figures_md5": {
+    "figUB_diff_OURS_vs_BC_beta0.01_T200.png": "2e44096ea2c3d0174406f792109cfc29",
+    "figUB_diff_OURS_vs_CC_beta0.01_T200.png": "f105e8e14902991d17245d4dcd089ff6",
+    "figUB_diff_OURS_vs_DCC_beta0.01_T200.png": "c54c8f5d946faf8fc4333bfc2e1d8742",
+    "figUB_diff_OURS_vs_DC_beta0.01_T200.png": "bbeed97700c192c5a8c3b827ac916d42",
+    "figUB_diff_OURS_vs_EC_beta0.01_T200.png": "d8b2170c49b61f2df5d4a19cf0290234",
+    "figUB_diff_OURS_vs_EDCC_beta0.01_T200.png": "b4aab15a99ff41952546ac03ad7f89b5",
+    "figUB_diff_OURS_vs_FTOPSIS_beta0.01_T200.png": "7b30eb48101e46d294241537bbc9998f",
+    "figUB_diff_OURS_vs_MC_beta0.01_T200.png": "17aa1780219386eb671fe24df9d1db08",
+    "figUB_diff_OURS_vs_MVC_beta0.01_T200.png": "423ba863f9f799fb9e3dfac90e2ff602",
+    "figUB_diff_OURS_vs_PC_beta0.01_T200.png": "e813bff32416c92497b0c9c4ecae20b9",
+    "figUB_diff_OURS_vs_PR_beta0.01_T200.png": "70ff8a3c5bd3e8f7cb0606d8061449ed",
+    "figUB_diff_OURS_vs_WKS_beta0.01_T200.png": "92982cf73e7175295b799c4df0f88fd6",
+    "figUB_diff_grid_beta0.01_T200.png": "bfb828d3db54b66de6ec0010a504d436",
+    "figUB_diff_step1_grid_beta0.01_T200.png": "aed4d26a5d0a08735469211069942a2d",
+    "../fig_round860_summary.png": "4fdab6a292bfc88731b3918be22f69b4"
+  },
+  "batch_context": {
+    "source": "删除前由 .workbuddy/backup/20260919f/check_r860.txt 逐项复核（原始表 batch_rounds.csv 已按作者指令删除，归档于 .workbuddy/backup/20260919g/results_sir_batch_until_stop/batch_rounds.csv）",
+    "n_rounds": 2004,
+    "round_mean_min": -0.0222,
+    "round_mean_max": 0.0335,
+    "batch_mean_of_round_means": 0.007,
+    "n_rounds_negative_mean": 331,
+    "n_rounds_positive_mean": 1673,
+    "share_positive_mean": 0.835,
+    "this_round_mean": -0.022013296792529478,
+    "percentile_of_this_round": 0.05,
+    "n_rounds_more_negative": 1,
+    "judge_histogram": {
+      "0": 2,
+      "1": 13,
+      "2": 74,
+      "3": 227,
+      "4": 396,
+      "5": 527,
+      "6": 410,
+      "7": 227,
+      "8": 107,
+      "9": 16,
+      "10": 5,
+      "11": 0
+    },
+    "negative_ratio_per_baseline": {
+      "BC": 0.777,
+      "WKS": 0.619,
+      "PC": 0.574,
+      "MVC": 0.548,
+      "FTOPSIS": 0.545,
+      "EC": 0.519,
+      "PR": 0.398,
+      "DC": 0.376,
+      "DCC": 0.33,
+      "CC": 0.196,
+      "EDCC": 0.188
+    },
+    "interpretation": "全 2004 轮里 11/11 出现 0 次；本轮（第 860 轮）Δ 均值位于第 0.05 百分位，即全批次中负得第二深的一轮，属「跑到出现为止」抽样得到的极端值。全批次 83.5% 的轮次 Δ 均值为正（基线略强），故正文只能写「单组不可分辨、整体基调稳定」，不能以本轮单独论证方法显著更优。"
+  },
+  "figures_md5_note": "键为 figures/ 内文件名；`../fig_round860_summary.png` 为 round_860 目录下的单轮摘要图。"
+}

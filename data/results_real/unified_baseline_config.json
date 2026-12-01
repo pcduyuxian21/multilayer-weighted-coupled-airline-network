@@ -1,0 +1,45 @@
+{
+  "all_baselines": [
+    "DC",
+    "BC",
+    "CC",
+    "EC",
+    "PR",
+    "WKS",
+    "EDCC",
+    "PC",
+    "DCC",
+    "FTOPSIS"
+  ],
+  "main_baselines": [
+    "DC",
+    "BC",
+    "CC",
+    "EC",
+    "WKS",
+    "EDCC",
+    "DCC",
+    "PR",
+    "PC",
+    "FTOPSIS"
+  ],
+  "appendix_baselines": [],
+  "category": {
+    "DC": "度类",
+    "BC": "路径类",
+    "CC": "路径类",
+    "EC": "特征向量类",
+    "PR": "特征向量类",
+    "WKS": "核分解类",
+    "EDCC": "有效距离类",
+    "FTOPSIS": "多属性决策类",
+    "PC": "社区类",
+    "DCC": "局部结构异质性"
+  },
+  "method_count": {
+    "all": 10,
+    "main": 10,
+    "appendix": 0
+  },
+  "_note": "对比基线集统一由本文件决定；当前为 10 个基线 + 本文方法 = 11 种。社区类基线为加权参与系数 PC（Guimerà & Amaral 2005）。有效距离类基线为有效距离接近中心性 EDCC（Brockmann & Helbing 2013; Du et al. 2015），2026-09-18 曾按作者要求退役，2026-09-19 按作者要求恢复。★ 两种顺序不可混用：all_baselines 是**运行组序 / 表 2 列序**（随机数流按此顺序跨组消耗），而正文 §5.2 的**呈现顺序**（＝图 6 子图字母序 (a)–(j)、图 4/图 5 与热图/柱状图的方法排列）为 DC、BC、CC、EC、PR、WKS、EDCC、DCC、PC、FTOPSIS —— 两者仅在 PC 与 DCC 的先后上不同。"
+}

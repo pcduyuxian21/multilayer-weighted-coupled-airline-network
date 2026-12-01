@@ -1,0 +1,36 @@
+{
+  "experiment": "§5.4.2 差异种子多源 SIR 对比",
+  "beta": 0.01,
+  "T": 200,
+  "runs": 40,
+  "seed": 20260831,
+  "gamma0": 0.1,
+  "lam": 0.5,
+  "rho_A": 63.63956547966332,
+  "beta_c": 0.0015713495094801682,
+  "beta_over_beta_c": 6.363956547966332,
+  "n_nodes_supra": 821,
+  "n_edges": 13578,
+  "n_china": 267,
+  "rule": "差异节点 = 两方法 Top-10 的对称差；各自全部作为 t=0 初始感染源（多源同时感染）",
+  "topk_rule": "方法秩升序，并列时按机场四字码字母序升序",
+  "n_diff_per_pair": {
+    "DC": 2,
+    "BC": 2,
+    "CC": 1,
+    "EC": 3,
+    "PR": 2,
+    "WKS": 4,
+    "DCC": 1,
+    "PC": 8,
+    "FTOPSIS": 3
+  },
+  "settle99_median": 101.0,
+  "errbar_file": "band_diffseeds_beta0.01_T200.csv",
+  "errbar_def": "每条曲线逐时间步给出 mean / sd（重复间标准差, ddof=1）/ se（sd/sqrt(RUNS)）及 mean±sd、mean±se 上下界，供误差棒绘图",
+  "ref_mean_curve_single": {
+    "t25": 0.0982241671114517,
+    "t200": 0.223533805945978
+  },
+  "note": "与 run_sir_diffseeds_beta010_T100.py 同建网、同动力学、同种子与重复次数、同差异节点规则；仅把 β 由 0.10 改为 0.01、T 由 100 改为 200。"
+}

@@ -1,0 +1,6 @@
+﻿network,n,m,k_avg,k_max,C_clustering,r_assortative,H_degree
+Domestic passenger layer,267,4118,30.85,170,0.7174,-0.37,2.3188
+International passenger layer,303,1304,8.61,117,0.0,-0.4361,3.7706
+Cargo layer,251,1034,8.24,100,0.3432,-0.4623,4.2557
+Aggregated network,551,5988,21.74,301,0.681,-0.4808,4.3792
+Co-location coupled supra-graph,821,6789,16.54,172,0.3077,-0.1336,3.4855
